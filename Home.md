@@ -8,7 +8,9 @@ Feel free to send me your suggestions or feedbacks.
 
 > Contact: cadu@japura.org
 
-#### Modules:
+--
+
+##### Modules:
 * [Japura - Debug](https://github.com/caduandrade/japura-debug/wiki)
 * [Japura - Framework](https://github.com/caduandrade/japura-framework/wiki)
 * [Japura - GUI](https://github.com/caduandrade/japura-gui/wiki)
